@@ -1,0 +1,7 @@
+{
+  "users": [],
+  "admin": {
+    "token": "admin-master-key-2024",
+    "access": "full"
+  }
+}

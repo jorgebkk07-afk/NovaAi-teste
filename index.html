@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaAI - IA Criativa Acessível</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="assets/logo.png" alt="NovaAI Logo">
+                <h1>NovaAI</h1>
+            </div>
+            <p class="tagline">Sua assistente criativa por apenas R$20/mês</p>
+        </header>
+
+        <main>
+            <div class="auth-section" id="authSection">
+                <div class="card">
+                    <h2>Acesse a NovaAI</h2>
+                    
+                    <div class="login-form" id="loginForm">
+                        <input type="text" id="accessKey" placeholder="Digite sua chave de acesso" required>
+                        <button onclick="verifyAccess()" class="btn-primary">Acessar IA</button>
+                        <p class="divider">ou</p>
+                        <button onclick="showPayment()" class="btn-secondary">Assinar por R$20/mês</button>
+                    </div>
+
+                    <div class="payment-form" id="paymentForm" style="display: none;">
+                        <h3>Assinar NovaAI</h3>
+                        <p>Desbloqueie acesso total por 30 dias</p>
+                        <div id="payment-element">
+                            <!-- Stripe Payment Element será injetado aqui -->
+                        </div>
+                        <button onclick="processPayment()" class="btn-primary" id="submit-payment">
+                            Pagar R$20,00
+                        </button>
+                        <button onclick="showLogin()" class="btn-link">Voltar ao login</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features">
+                <h3>O que você pode fazer com a NovaAI:</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <h4>📝 Infoprodutos</h4>
+                        <p>Crie ebooks, cursos e conteúdos digitais</p>
+                    </div>
+                    <div class="feature">
+                        <h4>💻 Sites & Apps</h4>
+                        <p>Desenvolva sites, aplicativos e sistemas</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🚀 Marketing</h4>
+                        <p>Estratégias de vendas e automações</p>
+                    </div>
+                    <div class="feature">
+                        <h4>💡 Ideias & Roteiros</h4>
+                        <p>Planejamento completo de projetos</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 NovaAI. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Suporte</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Política de Privacidade</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+    <script src="payment.js"></script>
+</body>
+</html>

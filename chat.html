@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaAI - Chat</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/favicon.ico">
+</head>
+<body class="dark-mode">
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-left">
+                <img src="assets/logo.png" alt="NovaAI" class="logo-small">
+                <h1>NovaAI</h1>
+            </div>
+            <div class="header-right">
+                <button id="themeToggle" class="btn-icon">🌙</button>
+                <button id="logoutBtn" class="btn-secondary">Sair</button>
+            </div>
+        </header>
+
+        <div class="chat-main">
+            <aside class="sidebar">
+                <button class="btn-new-chat" onclick="newChat()">+ Novo Chat</button>
+                <div class="chat-history" id="chatHistory">
+                    <!-- Histórico de conversas será carregado aqui -->
+                </div>
+            </aside>
+
+            <main class="chat-area">
+                <div class="messages-container" id="messagesContainer">
+                    <div class="welcome-message">
+                        <h2>Olá! Sou a NovaAI</h2>
+                        <p>Como posso ajudar você hoje?</p>
+                        <div class="quick-actions">
+                            <button class="quick-btn" onclick="quickAction('infoproduto')">Criar infoproduto</button>
+                            <button class="quick-btn" onclick="quickAction('site')">Desenvolver site</button>
+                            <button class="quick-btn" onclick="quickAction('marketing')">Estratégia de marketing</button>
+                            <button class="quick-btn" onclick="quickAction('codigo')">Gerar código</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <div class="input-container">
+                        <textarea 
+                            id="messageInput" 
+                            placeholder="Digite sua pergunta ou comando..." 
+                            rows="1"
+                        ></textarea>
+                        <button id="sendButton" onclick="sendMessage()" class="btn-send">➤</button>
+                    </div>
+                    <p class="input-hint">
+                        Exemplos: "Crie um roteiro para curso de marketing digital", 
+                        "Desenvolva um site HTML para restaurante"
+                    </p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+    <script src="ai.js"></script>
+</body>
+</html>
